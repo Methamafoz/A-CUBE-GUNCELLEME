@@ -2,6 +2,7 @@
   "surum": "1.6",
   "kanal": "BETA",
   "indirme": "https://github.com/Methamafoz/A-CUBE-GUNCELLEME/releases/latest",
+  "sayac": "https://script.google.com/macros/s/AKfycbwxe470PxdzWINtkoaGBj3UkNCgJz9du1DOBTwOnzvZ-AiDI6fMBExatN6ea9tgaEZy0A/exec",
   "notlar": {
     "tr": "1.6: Öğretmen haftada en fazla N gün (Esnek/Kesin). Bloklar sığmayınca en az bölmeyle %100 yerleşim. Uzman ayarlarında Tam hafta: bütün haftayı birlikte düzenleyip pencereyi azaltır. Çakılı ders, eş öğretmen ve aynı gün düzeltmeleri. Ayrıntı: Yardım ▸ Program Güncel mi?",
     "en": "1.6: At most N days a week per teacher (Flexible/Strict). 100% placement with the fewest splits when blocks do not fit. Full week in Expert settings: rearranges the whole week at once to reduce gaps. Fixes for pinned lessons, co-teachers and same-day lessons. Details: Help ▸ Is the program up to date?",
