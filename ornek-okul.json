@@ -1,0 +1,3099 @@
+{
+ "school_data": {
+  "school_info": {
+   "school_name": "A-CUBE Örnek Okulu",
+   "principal_name": "",
+   "days": [
+    "Pazartesi",
+    "Salı",
+    "Çarşamba",
+    "Perşembe",
+    "Cuma"
+   ],
+   "lessons_per_day": 8,
+   "day_hours": {},
+   "grade_levels": {
+    "9": 2,
+    "10": 2,
+    "11": 2,
+    "12": 2
+   },
+   "weekly_plan_template": {
+    "Pazartesi": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "Salı": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "Çarşamba": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "Perşembe": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "Cuma": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "course_rules": {
+    "Ders 1": {
+     "block": [
+      6
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 10": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 11": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 12": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 13": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 14": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 15": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 16": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 17": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 2": {
+     "block": [
+      5
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 3": {
+     "block": [
+      1
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 4": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 5": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 6": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 7": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 8": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    },
+    "Ders 9": {
+     "block": [
+      2
+     ],
+     "merge_singles": false,
+     "strict": false
+    }
+   },
+   "courses": [
+    "Ders 1",
+    "Ders 10",
+    "Ders 11",
+    "Ders 12",
+    "Ders 13",
+    "Ders 14",
+    "Ders 15",
+    "Ders 16",
+    "Ders 17",
+    "Ders 2",
+    "Ders 3",
+    "Ders 4",
+    "Ders 5",
+    "Ders 6",
+    "Ders 7",
+    "Ders 8",
+    "Ders 9"
+   ],
+   "lesson_duration": null,
+   "lesson_times": [],
+   "lesson_time_overrides": {},
+   "_day_hours_applied": {}
+  },
+  "classes": {
+   "9A": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "9B": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Murat Şablon",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "10A": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Zeynep Numune",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Elif Taslak",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "10B": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Zeynep Numune",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Selin Prova",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Mehmet Deneme",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "11A": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Ali Misal",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Zeynep Numune",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Zeynep Numune",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Zeynep Numune",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Zeynep Numune",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "11B": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Ali Misal",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Zeynep Numune",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Zeynep Numune",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Can Tasarı",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Emre Maket",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Zeynep Numune",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Zeynep Numune",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "12A": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Ali Misal",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Ali Misal",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Ali Misal",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Ali Misal",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   },
+   "12B": {
+    "courses": {
+     "Ders 1": {
+      "weekly_hours": 6,
+      "teacher": "Ayşe Örnek",
+      "block": [
+       6
+      ]
+     },
+     "Ders 2": {
+      "weekly_hours": 5,
+      "teacher": "Ali Misal",
+      "block": [
+       5
+      ]
+     },
+     "Ders 3": {
+      "weekly_hours": 1,
+      "teacher": "Ali Misal",
+      "block": [
+       1
+      ]
+     },
+     "Ders 4": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 5": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 6": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 7": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 8": {
+      "weekly_hours": 2,
+      "teacher": "Derya Model",
+      "block": [
+       2
+      ]
+     },
+     "Ders 9": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 10": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 11": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 12": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 13": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 14": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 15": {
+      "weekly_hours": 2,
+      "teacher": "Deniz Temsil",
+      "block": [
+       2
+      ]
+     },
+     "Ders 16": {
+      "weekly_hours": 2,
+      "teacher": "Ali Misal",
+      "block": [
+       2
+      ]
+     },
+     "Ders 17": {
+      "weekly_hours": 2,
+      "teacher": "Ali Misal",
+      "block": [
+       2
+      ]
+     }
+    },
+    "availability": {
+     "Pazartesi": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Salı": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Çarşamba": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Perşembe": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "Cuma": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ]
+    }
+   }
+  }
+ },
+ "teachers_data": {
+  "Ayşe Örnek": {
+   "assigned_classes": {
+    "12A": [
+     "Ders 1"
+    ],
+    "12B": [
+     "Ders 1"
+    ],
+    "9A": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ],
+    "9B": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Emre Maket": {
+   "assigned_classes": {
+    "11A": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ],
+    "11B": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Deniz Temsil": {
+   "assigned_classes": {
+    "12A": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ],
+    "12B": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Mehmet Deneme": {
+   "assigned_classes": {
+    "10A": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ],
+    "10B": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ],
+    "9A": [
+     "Ders 1"
+    ],
+    "9B": [
+     "Ders 1"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Zeynep Numune": {
+   "assigned_classes": {
+    "10A": [
+     "Ders 1"
+    ],
+    "10B": [
+     "Ders 1"
+    ],
+    "11A": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ],
+    "11B": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Ali Misal": {
+   "assigned_classes": {
+    "11A": [
+     "Ders 1"
+    ],
+    "11B": [
+     "Ders 1"
+    ],
+    "12A": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ],
+    "12B": [
+     "Ders 2",
+     "Ders 3",
+     "Ders 16",
+     "Ders 17"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Elif Taslak": {
+   "assigned_classes": {
+    "10A": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ],
+    "9A": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ],
+    "9B": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Can Tasarı": {
+   "assigned_classes": {
+    "10B": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ],
+    "11A": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ],
+    "11B": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Derya Model": {
+   "assigned_classes": {
+    "12A": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ],
+    "12B": [
+     "Ders 4",
+     "Ders 5",
+     "Ders 6",
+     "Ders 7",
+     "Ders 8"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Murat Şablon": {
+   "assigned_classes": {
+    "9A": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ],
+    "9B": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  },
+  "Selin Prova": {
+   "assigned_classes": {
+    "10A": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ],
+    "10B": [
+     "Ders 9",
+     "Ders 10",
+     "Ders 11",
+     "Ders 12",
+     "Ders 13",
+     "Ders 14",
+     "Ders 15"
+    ]
+   },
+   "availability": {
+    "Cuma": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Pazartesi": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Perşembe": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Salı": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "Çarşamba": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "available_courses": {
+    "Cuma": [],
+    "Pazartesi": [],
+    "Perşembe": [],
+    "Salı": [],
+    "Çarşamba": []
+   },
+   "ders_programı": {
+    "Cuma": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Pazartesi": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Perşembe": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Salı": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ],
+    "Çarşamba": [
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş",
+     "Boş"
+    ]
+   },
+   "dersi_yığ": true
+  }
+ }
+}
